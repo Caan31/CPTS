@@ -101,6 +101,7 @@ El **HTB Certified Penetration Testing Specialist (CPTS)** de Hack The Box Acade
 | Craft | 🐧 | Media | Subdominios (`api`/`gogs.craft.htb`) · Minería de historial de commits en Gogs → credenciales filtradas + **inyección `eval()`** en API REST · Pivote a MySQL vía script en base64 · Clave SSH filtrada en repo privado · **HashiCorp Vault** (rol SSH OTP `root_otp`) → root | [📄 Ver](./Maquinas/Craft/Craft_Writeup_ES.md) | [📄 View](./Maquinas/Craft/Craft_Writeup_EN.md) |
 | Delivery | 🐧 | Fácil | osTicket · Mattermost · Verificación de email vía ticket de soporte (buzón cruzado) · Credenciales filtradas en chat interno · LinPEAS · `config.json` de Mattermost · MySQL · Hashcat (`best66`) + John → root | [📄 Ver](./Maquinas/Delivery/Delivery_Writeup_ES.md) | [📄 View](./Maquinas/Delivery/Delivery_Writeup_EN.md) |
 | Driver | 🪟 | Fácil | Credenciales por defecto · Fichero `.scf` → captura de hash NTLMv2 con Responder · John · Evil-WinRM · WinPEAS · **PrintNightmare (CVE-2021-1675)** → Administrator | [📄 Ver](./Maquinas/Driver/Driver_Writeup_ES.md) | [📄 View](./Maquinas/Driver/Driver_Writeup_EN.md) |
+| EscapeTwo | 🪟 | Fácil | Active Directory (`sequel.htb`) · Credenciales filtradas en `.xlsx` (recurso `Accounting Department`) · MSSQL (`sa`) · `xp_cmdshell` → reverse shell · `sql-Configuration.INI` filtrado · Password spraying · BloodHound (`WriteOwner`) · PowerView (`ResetPassword`) · **ADCS ESC4** (`certipy-ad`) → Administrator | [📄 Ver](./Maquinas/EscapeTwo/EscapeTwo_Writeup_ES.md) | [📄 View](./Maquinas/EscapeTwo/EscapeTwo_Writeup_EN.md) |
 | Fluffy | 🪟 | Fácil | Active Directory (`fluffy.htb`) · **CVE-2025-24071** (fuga NTLM vía `.library-ms`) · Responder · Hashcat · Abuso de ACLs (`bloodyAD`) · **Shadow Credentials** (`certipy-ad`) · Evil-WinRM · **ESC16** (ADCS) → Administrator | [📄 Ver](./Maquinas/Fluffy/Fluffy_Writeup_ES.md) | [📄 View](./Maquinas/Fluffy/Fluffy_Writeup_EN.md) |
 | Remote | 🪟 | Fácil | **NFS anónimo** (`/site_backups`) · Base de datos **Umbraco CMS** (`Umbraco.sdf`) filtrada · John sobre hash SHA1 · **Umbraco 7.12.4 Authenticated RCE** (XSLT/C#) · Reverse shell (Nishang) · **TeamViewer** — descifrado AES con clave hardcodeada → Administrator | [📄 Ver](./Maquinas/Remote/Remote_Writeup_ES.md) | [📄 View](./Maquinas/Remote/Remote_Writeup_EN.md) |
 | Return | 🪟 | Fácil | Active Directory (`return.local`) · Panel web de impresora con LDAP manipulable · Captura de credenciales en claro con `nc` · Evil-WinRM · Grupo **Server Operators** · **Service hijacking** (`VGAuthService`) → SYSTEM | [📄 Ver](./Maquinas/Return/Return_Writeup_ES.md) | [📄 View](./Maquinas/Return/Return_Writeup_EN.md) |
@@ -187,6 +188,10 @@ CPTS/
 │   ├── Driver/
 │   │   ├── Driver_Writeup_ES.md                   ← máquina Driver (español)
 │   │   ├── Driver_Writeup_EN.md                   ← máquina Driver (English)
+│   │   └── Imagenes/                              ← capturas compartidas por ambas versiones
+│   ├── EscapeTwo/
+│   │   ├── EscapeTwo_Writeup_ES.md                ← máquina EscapeTwo (español)
+│   │   ├── EscapeTwo_Writeup_EN.md                ← máquina EscapeTwo (English)
 │   │   └── Imagenes/                              ← capturas compartidas por ambas versiones
 │   ├── Fluffy/
 │   │   ├── Fluffy_Writeup_ES.md                   ← máquina Fluffy (español)
