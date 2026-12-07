@@ -110,6 +110,18 @@ El **HTB Certified Penetration Testing Specialist (CPTS)** de Hack The Box Acade
 
 ---
 
+## `$ ls proyectos/`
+
+> A diferencia de `$ ls modulos/` y `$ ls maquinas/` (práctica guiada dentro de HTB Academy/HTB), esto son **proyectos propios de principio a fin**: laboratorios diseñados, desplegados y atacados por mí mismo desde cero, fuera de cualquier entorno guiado — pensados como piezas de portfolio profesional (CV incluido). Cada proyecto incluye informe completo en Markdown (para lectura en GitHub), Word y PDF, en español e inglés.
+
+| Proyecto | Entorno | Técnicas principales | Informe |
+|----------|---------|-----------------------|:--:|
+| Laboratorio de Active Directory | Windows Server 2016 + 2x Windows 10 (dominio `arabot.local`) | Responder (LLMNR/NBT-NS/mDNS) · John the Ripper · **NTLM Relay** (`ntlmrelayx.py`) · dump SAM/NTDS.dit (VSS) · Enumeración RPC (`rpcclient`) · **Kerberoasting** y **AS-REP Roasting** · **Golden Ticket** (Mimikatz + `ticketer.py`) + pass-the-ticket · Abuso de `.scf` en recurso SMB | [📄 Ver (ES)](./Proyectos/Laboratorio-AD/Laboratorio_AD_ES.md) · [📄 View (EN)](./Proyectos/Laboratorio-AD/AD_Lab_EN.md) |
+
+> 📌 Los informes en Word (`.docx`) y PDF, en ambos idiomas, están disponibles en la misma carpeta del proyecto para descarga directa.
+
+---
+
 ## `$ tree .`
 
 ```
@@ -142,55 +154,62 @@ CPTS/
 │   ├── Shells_and_Payloads_Writeup_ES.md          ← foothold + 3 hosts (español)
 │   ├── Shells_and_Payloads_Writeup_EN.md          ← foothold + 3 hosts (English)
 │   └── Imagenes/                                 ← capturas compartidas por ambas versiones
-└── Maquinas/
-    ├── Access/
-    │   ├── Access_Writeup_ES.md                   ← máquina Access (español)
-    │   ├── Access_Writeup_EN.md                   ← máquina Access (English)
-    │   └── Imagenes/                              ← capturas compartidas por ambas versiones
-    ├── Active/
-    │   ├── Active_Writeup_ES.md                   ← máquina Active (español)
-    │   ├── Active_Writeup_EN.md                   ← máquina Active (English)
-    │   └── Imagenes/                              ← capturas compartidas por ambas versiones
-    ├── Administrator/
-    │   ├── Administrator_Writeup_ES.md            ← máquina Administrator (español)
-    │   ├── Administrator_Writeup_EN.md            ← máquina Administrator (English)
-    │   └── Imagenes/                              ← capturas compartidas por ambas versiones
-    ├── Baby/
-    │   ├── Baby_Writeup_ES.md                     ← máquina Baby (español)
-    │   ├── Baby_Writeup_EN.md                     ← máquina Baby (English)
-    │   └── Imagenes/                              ← capturas compartidas por ambas versiones
-    ├── Craft/
-    │   ├── Craft_Writeup_ES.md                    ← máquina Craft (español)
-    │   ├── Craft_Writeup_EN.md                    ← máquina Craft (English)
-    │   └── Imagenes/                              ← capturas compartidas por ambas versiones
-    ├── Delivery/
-    │   ├── Delivery_Writeup_ES.md                 ← máquina Delivery (español)
-    │   ├── Delivery_Writeup_EN.md                 ← máquina Delivery (English)
-    │   └── Imagenes/                              ← capturas compartidas por ambas versiones
-    ├── Driver/
-    │   ├── Driver_Writeup_ES.md                   ← máquina Driver (español)
-    │   ├── Driver_Writeup_EN.md                   ← máquina Driver (English)
-    │   └── Imagenes/                              ← capturas compartidas por ambas versiones
-    ├── Fluffy/
-    │   ├── Fluffy_Writeup_ES.md                   ← máquina Fluffy (español)
-    │   ├── Fluffy_Writeup_EN.md                   ← máquina Fluffy (English)
-    │   └── Imagenes/                              ← capturas compartidas por ambas versiones
-    ├── Remote/
-    │   ├── Remote_Writeup_ES.md                   ← máquina Remote (español)
-    │   ├── Remote_Writeup_EN.md                   ← máquina Remote (English)
-    │   └── Imagenes/                              ← capturas compartidas por ambas versiones
-    ├── Return/
-    │   ├── Return_Writeup_ES.md                   ← máquina Return (español)
-    │   ├── Return_Writeup_EN.md                   ← máquina Return (English)
-    │   └── Imagenes/                              ← capturas compartidas por ambas versiones
-    ├── Sauna/
-    │   ├── Sauna_Writeup_ES.md                    ← máquina Sauna (español)
-    │   ├── Sauna_Writeup_EN.md                    ← máquina Sauna (English)
-    │   └── Imagenes/                              ← capturas compartidas por ambas versiones
-    └── Trick/
-        ├── Trick_Writeup_ES.md                    ← máquina Trick (español)
-        ├── Trick_Writeup_EN.md                    ← máquina Trick (English)
-        └── Imagenes/                              ← capturas compartidas por ambas versiones
+├── Maquinas/
+│   ├── Access/
+│   │   ├── Access_Writeup_ES.md                   ← máquina Access (español)
+│   │   ├── Access_Writeup_EN.md                   ← máquina Access (English)
+│   │   └── Imagenes/                              ← capturas compartidas por ambas versiones
+│   ├── Active/
+│   │   ├── Active_Writeup_ES.md                   ← máquina Active (español)
+│   │   ├── Active_Writeup_EN.md                   ← máquina Active (English)
+│   │   └── Imagenes/                              ← capturas compartidas por ambas versiones
+│   ├── Administrator/
+│   │   ├── Administrator_Writeup_ES.md            ← máquina Administrator (español)
+│   │   ├── Administrator_Writeup_EN.md            ← máquina Administrator (English)
+│   │   └── Imagenes/                              ← capturas compartidas por ambas versiones
+│   ├── Baby/
+│   │   ├── Baby_Writeup_ES.md                     ← máquina Baby (español)
+│   │   ├── Baby_Writeup_EN.md                     ← máquina Baby (English)
+│   │   └── Imagenes/                              ← capturas compartidas por ambas versiones
+│   ├── Craft/
+│   │   ├── Craft_Writeup_ES.md                    ← máquina Craft (español)
+│   │   ├── Craft_Writeup_EN.md                    ← máquina Craft (English)
+│   │   └── Imagenes/                              ← capturas compartidas por ambas versiones
+│   ├── Delivery/
+│   │   ├── Delivery_Writeup_ES.md                 ← máquina Delivery (español)
+│   │   ├── Delivery_Writeup_EN.md                 ← máquina Delivery (English)
+│   │   └── Imagenes/                              ← capturas compartidas por ambas versiones
+│   ├── Driver/
+│   │   ├── Driver_Writeup_ES.md                   ← máquina Driver (español)
+│   │   ├── Driver_Writeup_EN.md                   ← máquina Driver (English)
+│   │   └── Imagenes/                              ← capturas compartidas por ambas versiones
+│   ├── Fluffy/
+│   │   ├── Fluffy_Writeup_ES.md                   ← máquina Fluffy (español)
+│   │   ├── Fluffy_Writeup_EN.md                   ← máquina Fluffy (English)
+│   │   └── Imagenes/                              ← capturas compartidas por ambas versiones
+│   ├── Remote/
+│   │   ├── Remote_Writeup_ES.md                   ← máquina Remote (español)
+│   │   ├── Remote_Writeup_EN.md                   ← máquina Remote (English)
+│   │   └── Imagenes/                              ← capturas compartidas por ambas versiones
+│   ├── Return/
+│   │   ├── Return_Writeup_ES.md                   ← máquina Return (español)
+│   │   ├── Return_Writeup_EN.md                   ← máquina Return (English)
+│   │   └── Imagenes/                              ← capturas compartidas por ambas versiones
+│   ├── Sauna/
+│   │   ├── Sauna_Writeup_ES.md                    ← máquina Sauna (español)
+│   │   ├── Sauna_Writeup_EN.md                    ← máquina Sauna (English)
+│   │   └── Imagenes/                              ← capturas compartidas por ambas versiones
+│   └── Trick/
+│       ├── Trick_Writeup_ES.md                    ← máquina Trick (español)
+│       ├── Trick_Writeup_EN.md                    ← máquina Trick (English)
+│       └── Imagenes/                              ← capturas compartidas por ambas versiones
+└── Proyectos/
+    └── Laboratorio-AD/
+        ├── Laboratorio_AD_ES.md                   ← informe del proyecto (español)
+        ├── AD_Lab_EN.md                           ← informe del proyecto (English)
+        ├── Laboratorio_AD_Informe_ES.docx / .pdf  ← informe Word/PDF (español)
+        ├── AD_Lab_Report_EN.docx / .pdf           ← informe Word/PDF (English)
+        └── Imagenes/                              ← capturas y diagramas del laboratorio
 ```
 
 ---
