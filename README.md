@@ -106,6 +106,7 @@ El **HTB Certified Penetration Testing Specialist (CPTS)** de Hack The Box Acade
 | Remote | 🪟 | Fácil | **NFS anónimo** (`/site_backups`) · Base de datos **Umbraco CMS** (`Umbraco.sdf`) filtrada · John sobre hash SHA1 · **Umbraco 7.12.4 Authenticated RCE** (XSLT/C#) · Reverse shell (Nishang) · **TeamViewer** — descifrado AES con clave hardcodeada → Administrator | [📄 Ver](./Maquinas/Remote/Remote_Writeup_ES.md) | [📄 View](./Maquinas/Remote/Remote_Writeup_EN.md) |
 | Return | 🪟 | Fácil | Active Directory (`return.local`) · Panel web de impresora con LDAP manipulable · Captura de credenciales en claro con `nc` · Evil-WinRM · Grupo **Server Operators** · **Service hijacking** (`VGAuthService`) → SYSTEM | [📄 Ver](./Maquinas/Return/Return_Writeup_ES.md) | [📄 View](./Maquinas/Return/Return_Writeup_EN.md) |
 | Sauna | 🪟 | Fácil | Active Directory (`EGOTISTICAL-BANK.LOCAL`) · Enumeración LDAP anónima · OSINT web · `kerbrute` · **AS-REP Roasting** (`GetNPUsers`) · AutoLogon (WinPEAS) · BloodHound · **DCSync** (`secretsdump`) → SYSTEM | [📄 Ver](./Maquinas/Sauna/Sauna_Writeup_ES.md) | [📄 View](./Maquinas/Sauna/Sauna_Writeup_EN.md) |
+| Timelapse | 🪟 | Fácil | Active Directory (`timelapse.htb`) · SMB anónimo (`guest`) · ZIP + certificado `.pfx` crackeados en cadena (John) · Autenticación por certificado en WinRM · Historial de PowerShell filtrado · BloodHound (`ReadLAPSPassword`) · **LAPS** → Administrator | [📄 Ver](./Maquinas/Timelapse/Timelapse_Writeup_ES.md) | [📄 View](./Maquinas/Timelapse/Timelapse_Writeup_EN.md) |
 | Trick | 🐧 | Fácil | Transferencia de zona DNS (AXFR) · **SQL Injection** en login · Credencial expuesta vía DevTools · Fuzzing de subdominios (`wfuzz`) · **LFI** (traversal `....//`) → clave SSH · Abuso de `sudo` sobre `fail2ban` → root | [📄 Ver](./Maquinas/Trick/Trick_Writeup_ES.md) | [📄 View](./Maquinas/Trick/Trick_Writeup_EN.md) |
 
 > 📌 Igual que en los módulos, las respuestas de tipo flag (`user.txt`/`root.txt`) se omiten a propósito.
@@ -208,6 +209,10 @@ CPTS/
 │   ├── Sauna/
 │   │   ├── Sauna_Writeup_ES.md                    ← máquina Sauna (español)
 │   │   ├── Sauna_Writeup_EN.md                    ← máquina Sauna (English)
+│   │   └── Imagenes/                              ← capturas compartidas por ambas versiones
+│   ├── Timelapse/
+│   │   ├── Timelapse_Writeup_ES.md                ← máquina Timelapse (español)
+│   │   ├── Timelapse_Writeup_EN.md                ← máquina Timelapse (English)
 │   │   └── Imagenes/                              ← capturas compartidas por ambas versiones
 │   └── Trick/
 │       ├── Trick_Writeup_ES.md                    ← máquina Trick (español)
