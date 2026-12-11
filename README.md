@@ -97,6 +97,7 @@ El **HTB Certified Penetration Testing Specialist (CPTS)** de Hack The Box Acade
 | Active | 🪟 | Fácil | SMB anónimo (share `Replication`) · **GPP cpassword** (`Groups.xml` + `gpp-decrypt`) · **Kerberoasting** (`GetUserSPNs`) sobre el SPN de Administrator · John · Pass-the-password (`psexec`) → SYSTEM | [📄 Ver](./Maquinas/Active/Active_Writeup_ES.md) | [📄 View](./Maquinas/Active/Active_Writeup_EN.md) |
 | Administrator | 🪟 | Media | `kerbrute` · BloodHound (abuso de ACLs encadenado: `GenericAll`/`ForceChangePassword`/`GenericWrite`) · FTP → base de datos **Password Safe** crackeada · **Kerberoasting dirigido** (`targetedKerberoast.py`) · **DCSync** (`secretsdump`) → SYSTEM | [📄 Ver](./Maquinas/Administrator/Administrator_Writeup_ES.md) | [📄 View](./Maquinas/Administrator/Administrator_Writeup_EN.md) |
 | Baby | 🪟 | Fácil | Enumeración LDAP anónima · Contraseña inicial filtrada en `description` de un grupo · Password spraying (`crackmapexec`) · Reset de contraseña caducada (`smbpasswd`) · Evil-WinRM · Abuso de **`SeBackupPrivilege`** (Backup Operators) · **Volume Shadow Copy** (`diskshadow`) → `ntds.dit` · `secretsdump` → pass-the-hash → SYSTEM | [📄 Ver](./Maquinas/Baby/Baby_Writeup_ES.md) | [📄 View](./Maquinas/Baby/Baby_Writeup_EN.md) |
+| Bastion | 🪟 | Fácil | SMB `guest` (recurso `Backups` R/W) · Montaje remoto de `.vhd` con 7-Zip sin descargarlo · Extracción de SAM/SYSTEM · `secretsdump` · Hashcat (NTLM) → SSH · mRemoteNG (credenciales cifradas) · `mremoteng_decrypt` → Administrator | [📄 Ver](./Maquinas/Bastion/Bastion_Writeup_ES.md) | [📄 View](./Maquinas/Bastion/Bastion_Writeup_EN.md) |
 | Cicada | 🪟 | Fácil | SMB anónimo (`guest`) · Contraseña por defecto filtrada en recurso `HR` · `--rid-brute` para enumerar usuarios sin wordlist · Password spraying (`netexec`) · Contraseña filtrada en `description` (`rpcclient querydispinfo`) · Script de backup con credencial en claro · Abuso de **`SeBackupPrivilege`** (Backup Operators) · `secretsdump` (SAM/SYSTEM) → pass-the-hash → Administrator | [📄 Ver](./Maquinas/Cicada/Cicada_Writeup_ES.md) | [📄 View](./Maquinas/Cicada/Cicada_Writeup_EN.md) |
 | Craft | 🐧 | Media | Subdominios (`api`/`gogs.craft.htb`) · Minería de historial de commits en Gogs → credenciales filtradas + **inyección `eval()`** en API REST · Pivote a MySQL vía script en base64 · Clave SSH filtrada en repo privado · **HashiCorp Vault** (rol SSH OTP `root_otp`) → root | [📄 Ver](./Maquinas/Craft/Craft_Writeup_ES.md) | [📄 View](./Maquinas/Craft/Craft_Writeup_EN.md) |
 | Delivery | 🐧 | Fácil | osTicket · Mattermost · Verificación de email vía ticket de soporte (buzón cruzado) · Credenciales filtradas en chat interno · LinPEAS · `config.json` de Mattermost · MySQL · Hashcat (`best66`) + John → root | [📄 Ver](./Maquinas/Delivery/Delivery_Writeup_ES.md) | [📄 View](./Maquinas/Delivery/Delivery_Writeup_EN.md) |
@@ -173,6 +174,10 @@ CPTS/
 │   ├── Baby/
 │   │   ├── Baby_Writeup_ES.md                     ← máquina Baby (español)
 │   │   ├── Baby_Writeup_EN.md                     ← máquina Baby (English)
+│   │   └── Imagenes/                              ← capturas compartidas por ambas versiones
+│   ├── Bastion/
+│   │   ├── Bastion_Writeup_ES.md                  ← máquina Bastion (español)
+│   │   ├── Bastion_Writeup_EN.md                  ← máquina Bastion (English)
 │   │   └── Imagenes/                              ← capturas compartidas por ambas versiones
 │   ├── Cicada/
 │   │   ├── Cicada_Writeup_ES.md                   ← máquina Cicada (español)
